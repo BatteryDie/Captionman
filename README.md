@@ -8,11 +8,11 @@ Captionman is an accessibility closed captions mod for R.E.P.O. game, making the
 
 ## Mod Dependencies
 Required:
-- [BepInEx 5.x](https://github.com/BepInEx/BepInEx)
+- BepInEx 5.x [(Thunderstore)](https://thunderstore.io/c/repo/p/BepInEx/BepInExPack/v/5.4.2304/) [(GitHub)](https://github.com/BepInEx/BepInEx)
 
 Optional:
-- [MenuLib](https://github.com/IsThatTheRealNick/MenuLib) for REPOConfig
-- [REPOConfig](https://github.com/IsThatTheRealNick/REPOConfig) for in-game configuration UI that let you adjust the caption settings
+- MenuLib [(Thunderstore)](https://thunderstore.io/c/repo/p/REPOModding/MenuLib/) [(GitHub)](https://github.com/REPOModding/MenuLib) for REPOConfig
+- REPOConfig [(Thunderstore)](https://thunderstore.io/c/repo/p/REPOModding/REPOConfig/) [(GitHub)](https://github.com/REPOModding/REPOConfig) for in-game configuration UI that let you adjust the caption settings
 
 ## Technical Details
 

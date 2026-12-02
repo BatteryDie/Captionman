@@ -12,7 +12,7 @@ Never miss an important sound again! Captionman shows captions for:
 
 ## Customization
 
-To adjust the caption settings, you can use [MenuLib](https://github.com/IsThatTheRealNick/MenuLib)+[REPOConfig](https://github.com/IsThatTheRealNick/REPOConfig) or edit the config file directly at `BepInEx/config/BatteryDie.Captionman.cfg` to customize:
+To adjust the caption settings, you can use [MenuLib](https://thunderstore.io/c/repo/p/REPOModding/MenuLib/)+[REPOConfig](https://thunderstore.io/c/repo/p/REPOModding/REPOConfig/) or edit the config file directly at `BepInEx/config/BatteryDie.Captionman.cfg` to customize:
 
 | Setting | Default | What It Does |
 |---------|---------|--------------|
